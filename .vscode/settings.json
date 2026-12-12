@@ -1,6 +1,10 @@
 {
-    "chat.disableAIFeatures": true,
-    "github.copilot.enable": {
-        "*": false
-    }
+  "chat.disableAIFeatures": true,
+  "chat.agent.enabled": false,
+  "github.copilot.enable": {
+    "*": false,
+    "cpp": false
+  },
+  "editor.inlineSuggest.enabled": false,
+  "github.copilot.nextEditSuggestions.enabled": false
 }
